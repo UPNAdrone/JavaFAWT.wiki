@@ -1,0 +1,2 @@
+# Hardware
+This page features a description of the available hardware design for constructing a FAWT using different techniques and manufacturing processes, depending on material availability and budget. You will find the bill of materials (BOM), manufacturing steps, and photographs of the assembly.
