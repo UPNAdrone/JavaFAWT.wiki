@@ -11,14 +11,14 @@ In case you need to change some connection protocol, ip address, port number,...
 In any other case, please contact us.
 
 
-## INTRODUCTION
+## Introduction
 
 
 To control the fan modules there is needed a computer and some raspberries. The raspberries are the ones that modify the speed of the fans, but we want to do these modifications from our computer. Hence, the computer has to be connected to each one of the raspberries.
 
 
 
-## CLIENT
+## Client
 
 
 ### Raspberry pi settings (repeat for each raspberry)
@@ -71,7 +71,7 @@ To control the fan modules there is needed a computer and some raspberries. The 
 6.  From now on, you won’t have to use the raspberries anymore. During the execution, the raspberries will be printing the messages they are receiving in the terminal, just if necessary.
 
 
-##  SERVER
+##  Server
 1.  Enter the “/software/serverCode” folder.
 
 
@@ -99,7 +99,7 @@ Use the scrolling bar to set the speed you want for the selected fans. Once set,
 7. Before closing the program don’t forget to Stop All the fans. Otherwise, they will keep the last speed value you gave them, and as soon as they connect to current, they will spin at this speed.
 
 
-##  FUNCTIONALITY FILES
+##  Functionality files
 
 
 1. In the software folder, inside functionalities, there are some example files that can be used to execute the fans with them.
